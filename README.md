@@ -286,7 +286,18 @@ print(uniqueNumbers) // prints the set, showing that duplicates are not allowed
 
 
 // Tuples
-let httpResponse = (statusCode: 200, message: "OK")
+let userInfoTuple:(String, Int,Bool) = ("Arun", 30, true) // a tuple with three elements of different types
+
+print(userInfoTuple.0) // prints the first element of the tuple
+print(userInfoTuple.1) // prints the second element of the tuple
+print(userInfoTuple.2) // prints the third element of the tuple
+
+// Named tuple
+let userInfoNamedTuple = (name: "Arun", age: 30, isActive: true) // a tuple with named elements
+
+print(userInfoNamedTuple.name) // prints the name element of the tuple
+print(userInfoNamedTuple.age) // prints the age from the named tuple
+print(userInfoNamedTuple.isActive) // prints the isActive from the named tuple
 ```
 
 ### Functions
