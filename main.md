@@ -29,28 +29,38 @@ let firstName : String = "John", lastName : String  = "Doe"
 
 ### Data types
 
+**Integer data type:**
+
 ```swift
-// Integer data type
 var age: Int = 30 // Integer data type
 var height: Int8 = 180 // 8-bit Integer data type
 var weight: Int16 = 75 // 16-bit Integer data type
 var distance: Int32 = 1000 // 32-bit Integer data type
 var population: Int64 = 1000000 // 64-bit Integer data type
 var unsignedAge: UInt = 30 // Unsigned Integer data type
+```
 
-// Floating-point data types
+**Floating-point data types:**
+
+```swift
 var temperature: Float = 36.6 // Float data type
 var float16Value: Float16 = 1.23 // 16-bit Float data type
 var someValue: Float32 = 1.23 // 32-bit Float data type
 var anotherValue: Float64 = 4.56 // 64-bit Float data type
 let piValue: Double = 3.14159 // Double data type
+```
 
+**Textual data types:**
 
-let isSwiftFun: Bool = true // Boolean data type
-
-// Textual data types
+```swift
 let ch: Character = "A" // Character data type
 let greeting: String = "Hello, World!" // String data type
+```
+
+**Boolean data types:**
+
+```swift
+let isSwiftFun: Bool = true // Boolean data type
 ```
 
 ### Arrays
