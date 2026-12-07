@@ -30,10 +30,27 @@ let firstName : String = "John", lastName : String  = "Doe"
 ### Data types
 
 ```swift
+// Integer data type
+var age: Int = 30 // Integer data type
+var height: Int8 = 180 // 8-bit Integer data type
+var weight: Int16 = 75 // 16-bit Integer data type
+var distance: Int32 = 1000 // 32-bit Integer data type
+var population: Int64 = 1000000 // 64-bit Integer data type
+var unsignedAge: UInt = 30 // Unsigned Integer data type
+
+// Floating-point data types
+var temperature: Float = 36.6 // Float data type
+var float16Value: Float16 = 1.23 // 16-bit Float data type
+var someValue: Float32 = 1.23 // 32-bit Float data type
+var anotherValue: Float64 = 4.56 // 64-bit Float data type
+let piValue: Double = 3.14159 // Double data type
+
+
 let isSwiftFun: Bool = true // Boolean data type
-let pi: Double = 3.14159 // Double data type
-let e: Float = 2.71828 // Float data type
+
+// Textual data types
 let ch: Character = "A" // Character data type
+let greeting: String = "Hello, World!" // String data type
 ```
 
 ### Arrays
@@ -92,7 +109,7 @@ for i in numbersSlice.indices {
 let names = ["Alice", "Bob", "Charlie", "David", "Eve"]
 var sliceNames = names[1...3] // creating a slice of the array
 print(sliceNames) // prints the slice of the array
-// sliceNames[0] = "Arun"  This will not work and will give an error because sliceNames is a slice and not a mutable array. To modify the original array, you can use the following approach:
+sliceNames[0] = "Arun"  This will not work and will give an error because sliceNames is a slice and not a mutable array. To modify the original array, you can use the following approach:
 var mutableNames = Array(sliceNames) // creating a mutable copy of the slice
 mutableNames[0] = "Arun" // modifying the first element of the mutable copy
 print(mutableNames) // prints the modified mutable copy
@@ -256,6 +273,10 @@ print(person["name"] ?? "No name") // prints the name from the dictionary
 var uniqueNumbers: Set<Int> = [1, 2, 3, 4, 5]
 uniqueNumbers.insert(3) // trying to insert a duplicate value
 print(uniqueNumbers) // prints the set, showing that duplicates are not allowed
+
+
+// Tuples
+let httpResponse = (statusCode: 200, message: "OK")
 ```
 
 ### Functions
@@ -270,6 +291,23 @@ func greet(name: String) -> String {
 func addNumbers(a: Int, b: Int) -> Int {
     return a + b
 }
+
+// function with default parameter values
+func defaultParameterFunction(name: String = "Guest") -> String {
+    return "Hello, \(name)!"
+}
+
+// vardaic function
+func sumOfNumbers(numbers: Int...) -> Int {
+    var total = 0
+    for number in numbers {
+        total += number
+    }
+    return total
+}
+
+
+let res= sumOfNumbers(numbers: 1, 2, 3, 4, 5) // calling the variadic function
 ```
 
 ### Enums
